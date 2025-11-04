@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Watering Basics",
+    "content": "Most indoor plants prefer deep, infrequent watering. Let the top 1-2 inches of soil dry out before watering again. Overwatering is the most common cause of houseplant stress."
+  },
+  {
+    "id": 2,
+    "title": "Light Needs",
+    "content": "Match plants to the light available: low light (ZZ, Snake Plant), bright indirect (Monstera, Pothos), and direct morning sun for sun-loving varieties. Rotate plants occasionally for even growth."
+  },
+  {
+    "id": 3,
+    "title": "Fertilizing",
+    "content": "Feed plants with a balanced liquid fertilizer during the growing season (spring and summer) every 4-6 weeks. Reduce feeding in fall and winter."
+  },
+  {
+    "id": 4,
+    "title": "Humidity & Temperature",
+    "content": "Many tropical indoor plants enjoy higher humidity. Group plants, use a pebble tray, or a humidifier for dry winter months. Keep temperatures between 60–75°F (15–24°C) for most varieties."
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 18,
+    "rating": 4.8,
+    "availableStock": 10,
+    "careLevel": "Easy",
+    "description": "A hardy plant that purifies indoor air and thrives in low light. Great for beginners and low-maintenance spaces.",
+    "image": "public/brina-blum-wATDAuB4Gto-unsplash.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "Monstera Deliciosa",
+    "category": "Decor",
+    "price": 45,
+    "rating": 4.7,
+    "availableStock": 5,
+    "careLevel": "Moderate",
+    "description": "Iconic split-leaf plant that adds a tropical touch and suits bright, indirect light conditions.",
+    "image": "public/caleb-george-5sF6NrB1MEg-unsplash.jpg",
+    "providerName": "Leaf & Co."
+  },
+  {
+    "plantId": 3,
+    "plantName": "Pothos (Golden)",
+    "category": "Trailing",
+    "price": 22,
+    "rating": 4.6,
+    "availableStock": 14,
+    "careLevel": "Easy",
+    "description": "A versatile trailing vine with golden variegation — forgiving and fast-growing in many indoor conditions.",
+    "image": "public/galina-n-miziNqvJx5M-unsplash.jpg",
+    "providerName": "GreenThumbs Market"
+  },
+  {
+    "plantId": 4,
+    "plantName": "ZZ Plant",
+    "category": "Low Light",
+    "price": 30,
+    "rating": 4.5,
+    "availableStock": 8,
+    "careLevel": "Easy",
+    "description": "Extremely tolerant and low-maintenance. Ideal for offices and rooms with minimal natural light.",
+    "image": "public/nagy-arnold-X_IvVDuHvDQ-unsplash.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 5,
+    "plantName": "Fiddle Leaf Fig",
+    "category": "Statement",
+    "price": 85,
+    "rating": 4.2,
+    "availableStock": 3,
+    "careLevel": "Challenging",
+    "description": "Dramatic large leaves that make a statement — prefers bright, consistent light and careful watering.",
+    "image": "public/olena-bohovyk-TpALGJoHFP8-unsplash.jpg",
+    "providerName": "Studio Verde"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Spider Plant",
+    "category": "Air Purifier",
+    "price": 16,
+    "rating": 4.4,
+    "availableStock": 20,
+    "careLevel": "Easy",
+    "description": "Classic hanging plant with arching leaves and baby 'spiderettes' — great for shelves and hanging baskets.",
+    "image": "public/sindre-aalberg-trLH1jzemt8-unsplash.jpg",
+    "providerName": "GreenThumbs Market"
+  }
+]

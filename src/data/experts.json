@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Asha Patel",
+    "specialization": "Tropical Houseplants",
+    "bio": "Asha helps urban gardeners keep tropicals thriving in small apartments.",
+    "image": "https://i.postimg.cc/Y0t8Qy6r/asha.png"
+  },
+  {
+    "id": 2,
+    "name": "Diego Morales",
+    "specialization": "Propagation & Plant Health",
+    "bio": "Diego teaches propagation techniques and pest/disease diagnosis.",
+    "image": "https://i.postimg.cc/3xg3Qqk7/diego.png"
+  },
+  {
+    "id": 3,
+    "name": "Lina Chen",
+    "specialization": "Low-light Plant Care",
+    "bio": "Lina specializes in creating lush spaces in low-light homes and offices.",
+    "image": "https://i.postimg.cc/8z9Yf9mh/lina.png"
+  },
+  {
+    "id": 4,
+    "name": "Marcus Green",
+    "specialization": "Eco-friendly Styling",
+    "bio": "Marcus blends interior styling with plant health for sustainable decor.",
+    "image": "https://i.postimg.cc/7Yg0s5wq/marcus.png"
+  }
+]
